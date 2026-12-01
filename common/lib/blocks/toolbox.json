@@ -1,0 +1,77 @@
+{
+  "format": "spiderpi-block-toolbox",
+  "format_version": 1,
+  "kind": "categoryToolbox",
+  "default_categories": [
+    {
+      "name": "Events",
+      "colour": "290",
+      "block_types": ["when_run"]
+    },
+    {
+      "name": "Move",
+      "colour": "160",
+      "block_types": ["move_forward", "move_backward", "move_sideways", "move_turn", "move_stop", "wait_seconds"]
+    },
+    {
+      "name": "more",
+      "colour": "160",
+      "block_types": ["action_dance", "action_wave"]
+    },
+    {
+      "name": "Lights",
+      "colour": "300",
+      "block_types": ["lights_set_color", "lights_off"]
+    },
+    {
+      "name": "Sound",
+      "colour": "20",
+      "block_types": ["say_text", "buzzer_beep"]
+    },
+    {
+      "name": "Sensors",
+      "colour": "65",
+      "block_types": ["sensor_distance_cm", "sensor_is_closer_than"]
+    },
+    {
+      "name": "more",
+      "colour": "65",
+      "block_types": ["sensor_can_see_color"]
+    },
+    {
+      "name": "Logic",
+      "colour": "210",
+      "block_types": ["controls_if", "logic_compare", "logic_operation", "logic_boolean", "logic_negate"],
+      "source": "blockly-core"
+    },
+    {
+      "name": "Loops",
+      "colour": "120",
+      "block_types": ["controls_repeat_ext", "controls_whileUntil"],
+      "source": "blockly-core"
+    },
+    {
+      "name": "Text",
+      "colour": "160",
+      "block_types": ["text", "text_print"],
+      "source": "blockly-core"
+    },
+    {
+      "name": "Math",
+      "colour": "230",
+      "block_types": ["math_number", "math_arithmetic"],
+      "source": "blockly-core"
+    },
+    {
+      "name": "Functions",
+      "colour": "290",
+      "block_types": ["procedures_defnoreturn", "procedures_callnoreturn"],
+      "source": "blockly-core"
+    },
+    {
+      "name": "Notes",
+      "colour": "0",
+      "block_types": ["note_text"]
+    }
+  ]
+}

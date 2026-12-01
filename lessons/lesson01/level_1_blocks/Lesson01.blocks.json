@@ -1,0 +1,52 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson01/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 1,
+  "title": "Moving Around (Blocks)",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## 1. Walk forward and back\nAdd a **move forward** block, then a **wait** block, then **move backward**. Press **Run** and watch the legs move.",
+      "toolbox": ["when_run", "move_forward", "move_backward", "wait_seconds"],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [{"type": "when_run", "id": "start_block", "x": 480, "y": 40}]
+        }
+      },
+      "locked": ["start_block"],
+      "hint": "Snap move forward under when Run clicked, then move backward under that.",
+      "show_python": false
+    },
+    {
+      "id": "step2",
+      "instructions": "## 2. Turn and strafe\nNow add a **turn** block and a **strafe** block. Try turning left, then strafing right.",
+      "toolbox": ["when_run", "move_forward", "move_backward", "move_turn", "move_sideways", "move_stop", "wait_seconds"],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [{"type": "when_run", "id": "start_block", "x": 480, "y": 40}]
+        }
+      },
+      "locked": ["start_block"],
+      "hint": "Strafe moves sideways without turning -- useful for lining up with something.",
+      "show_python": false
+    },
+    {
+      "id": "step3",
+      "instructions": "## 3. Light it up\nAdd a **set lights to** block and a **say** block, so SpiderPi lights up and greets you before it moves.",
+      "toolbox": ["when_run", "move_forward", "move_backward", "move_turn", "move_sideways", "move_stop", "wait_seconds", "lights_set_color", "say_text"],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [{"type": "when_run", "id": "start_block", "x": 480, "y": 40}]
+        }
+      },
+      "locked": ["start_block"],
+      "hint": "Put the lights and say blocks first, then your movement blocks after.",
+      "show_python": true
+    }
+  ]
+}

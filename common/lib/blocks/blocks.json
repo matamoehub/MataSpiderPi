@@ -1,0 +1,279 @@
+{
+  "format": "spiderpi-block-catalogue",
+  "format_version": 1,
+  "blocks": [
+    {
+      "type": "when_run",
+      "category": "Events",
+      "python": null,
+      "is_event_root": true,
+      "json": {
+        "type": "when_run",
+        "message0": "when Run clicked",
+        "nextStatement": null,
+        "colour": 290,
+        "tooltip": "The program starts here. Every program needs exactly one of these.",
+        "deletable": false,
+        "movable": false
+      }
+    },
+    {
+      "type": "move_forward",
+      "category": "Move",
+      "python": "myRobot.body.forward(seconds={SECONDS})",
+      "json": {
+        "type": "move_forward",
+        "message0": "move forward for %1 seconds",
+        "args0": [
+          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Walk forward."
+      }
+    },
+    {
+      "type": "move_backward",
+      "category": "Move",
+      "python": "myRobot.body.backward(seconds={SECONDS})",
+      "json": {
+        "type": "move_backward",
+        "message0": "move backward for %1 seconds",
+        "args0": [
+          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Walk backward."
+      }
+    },
+    {
+      "type": "move_sideways",
+      "category": "Move",
+      "python": "myRobot.body.{DIRECTION}(seconds={SECONDS})",
+      "json": {
+        "type": "move_sideways",
+        "message0": "strafe %1 for %2 seconds",
+        "args0": [
+          {"type": "field_dropdown", "name": "DIRECTION", "options": [["left", "left"], ["right", "right"]]},
+          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Step sideways without turning."
+      }
+    },
+    {
+      "type": "move_turn",
+      "category": "Move",
+      "python": "myRobot.body.turn_{DIRECTION}(seconds={SECONDS})",
+      "json": {
+        "type": "move_turn",
+        "message0": "turn %1 for %2 seconds",
+        "args0": [
+          {"type": "field_dropdown", "name": "DIRECTION", "options": [["left", "left"], ["right", "right"]]},
+          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Turn on the spot."
+      }
+    },
+    {
+      "type": "move_stop",
+      "category": "Move",
+      "python": "myRobot.body.stop()",
+      "json": {
+        "type": "move_stop",
+        "message0": "stop moving",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Stop walking right now."
+      }
+    },
+    {
+      "type": "wait_seconds",
+      "category": "Move",
+      "python": "time.sleep({SECONDS})",
+      "json": {
+        "type": "wait_seconds",
+        "message0": "wait %1 seconds",
+        "args0": [
+          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Pause for a number of seconds."
+      }
+    },
+    {
+      "type": "action_dance",
+      "category": "Move",
+      "is_advanced": true,
+      "python": "myRobot.body.dance()",
+      "json": {
+        "type": "action_dance",
+        "message0": "do a dance",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Play the built-in dance move."
+      }
+    },
+    {
+      "type": "action_wave",
+      "category": "Move",
+      "is_advanced": true,
+      "python": "myRobot.body.wave()",
+      "json": {
+        "type": "action_wave",
+        "message0": "wave",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Play the built-in wave move."
+      }
+    },
+    {
+      "type": "lights_set_color",
+      "category": "Lights",
+      "python": "myRobot.lights.all({COLOR})",
+      "json": {
+        "type": "lights_set_color",
+        "message0": "set lights to %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "COLOR",
+            "options": [
+              ["red", "255, 0, 0"],
+              ["green", "0, 255, 0"],
+              ["blue", "0, 0, 255"],
+              ["yellow", "255, 255, 0"],
+              ["purple", "160, 32, 240"],
+              ["off", "0, 0, 0"]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 300,
+        "tooltip": "Change the colour of the body lights."
+      }
+    },
+    {
+      "type": "lights_off",
+      "category": "Lights",
+      "python": "myRobot.lights.off()",
+      "json": {
+        "type": "lights_off",
+        "message0": "turn lights off",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 300,
+        "tooltip": "Turn the body lights off."
+      }
+    },
+    {
+      "type": "say_text",
+      "category": "Sound",
+      "python": "myRobot.speech.say({TEXT})",
+      "json": {
+        "type": "say_text",
+        "message0": "say %1",
+        "args0": [
+          {"type": "input_value", "name": "TEXT", "check": "String"}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 20,
+        "tooltip": "Speak some text out loud."
+      }
+    },
+    {
+      "type": "buzzer_beep",
+      "category": "Sound",
+      "python": "myRobot.sound.beep()",
+      "json": {
+        "type": "buzzer_beep",
+        "message0": "beep",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 20,
+        "tooltip": "A short beep."
+      }
+    },
+    {
+      "type": "sensor_distance_cm",
+      "category": "Sensors",
+      "python": "blocks_runtime.distance_cm_or(myRobot)",
+      "shape": "value",
+      "json": {
+        "type": "sensor_distance_cm",
+        "message0": "distance (cm)",
+        "output": "Number",
+        "colour": 65,
+        "tooltip": "How far away the nearest thing in front is, in centimetres. Reports 999 when nothing is in range or the sensor isn't ready."
+      }
+    },
+    {
+      "type": "sensor_is_closer_than",
+      "category": "Sensors",
+      "python": "(blocks_runtime.distance_cm_or(myRobot) < {CM})",
+      "shape": "value",
+      "json": {
+        "type": "sensor_is_closer_than",
+        "message0": "something closer than %1 cm ?",
+        "args0": [
+          {"type": "field_number", "name": "CM", "value": 20, "min": 1, "max": 500, "precision": 1}
+        ],
+        "output": "Boolean",
+        "colour": 65,
+        "tooltip": "True when something is within that many centimetres."
+      }
+    },
+    {
+      "type": "sensor_can_see_color",
+      "category": "Sensors",
+      "is_advanced": true,
+      "python": "blocks_runtime.can_see_color_is(myRobot, {COLOR})",
+      "shape": "value",
+      "json": {
+        "type": "sensor_can_see_color",
+        "message0": "camera sees %1 ?",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "COLOR",
+            "options": [["red", "\"red\""], ["green", "\"green\""], ["blue", "\"blue\""], ["yellow", "\"yellow\""]]
+          }
+        ],
+        "output": "Boolean",
+        "colour": 65,
+        "tooltip": "True when the camera currently sees that colour anywhere in frame."
+      }
+    },
+    {
+      "type": "note_text",
+      "category": "Notes",
+      "python": "# {TEXT}",
+      "json": {
+        "type": "note_text",
+        "message0": "📝 note: %1",
+        "args0": [
+          {"type": "field_input", "name": "TEXT", "text": "explain what this does"}
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 0,
+        "tooltip": "A note for you or your teacher -- same as a # comment in a Jupyter lesson. Doesn't affect the robot."
+      }
+    }
+  ]
+}

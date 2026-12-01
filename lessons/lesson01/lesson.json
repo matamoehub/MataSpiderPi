@@ -13,6 +13,12 @@
       "id": "demos",
       "title": "Demos",
       "entry": "Robot_Demo.ipynb"
+    },
+    {
+      "id": "level_1_blocks",
+      "title": "Level 1 (Blocks)",
+      "entry": "Lesson01.blocks.json",
+      "kind": "blocks"
     }
   ]
 }
