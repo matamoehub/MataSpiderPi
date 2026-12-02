@@ -137,7 +137,8 @@
         "arm_lower",
         "arm_turn",
         "arm_center_turn",
-        "arm_move_to"
+        "arm_move_to",
+        "arm_pick_at"
       ]
     },
     {
@@ -169,7 +170,8 @@
       "block_types": [
         "sensor_hand_sign",
         "sensor_count_color",
-        "vision_move_towards_color"
+        "vision_move_towards_color",
+        "sensor_can_see_face"
       ]
     },
     {

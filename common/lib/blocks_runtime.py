@@ -185,6 +185,15 @@ def hand_sign_or(robot, default: str = "") -> str:
     return str(moves[0]) if moves else default
 
 
+def can_see_face_is(robot) -> bool:
+    """sensor_can_see_face block helper -- True when the camera currently
+    sees a face, False on any read failure."""
+    try:
+        return bool(robot.vision.detect_faces(show=False).get("found"))
+    except Exception:
+        return False
+
+
 def rps_winner(player: str, robot_move: str) -> str:
     """value_rps_winner block helper (lesson13) -- decide a rock/paper/
     scissors round. "retry" when no hand sign was seen (player is falsy,
@@ -215,4 +224,5 @@ __all__ = [
     "count_color_or",
     "move_towards_color",
     "rps_winner",
+    "can_see_face_is",
 ]
