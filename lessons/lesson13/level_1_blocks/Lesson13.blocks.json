@@ -1,0 +1,56 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson13/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 13 (Blocks) - Rock Paper Scissors Vision",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Lesson 13: Rock Paper Scissors Vision\nGet ready, count down together, capture your hand sign with the camera, let SpiderPi choose its own move, decide the winner, then react.\n\n**Required flow:** get ready (open gripper, lights, camera centred) -> count down -> store your hand sign and SpiderPi's random move in variables -> work out the winner -> show SpiderPi's move and react to the result.",
+      "toolbox": [
+        "when_run",
+        "camera_center",
+        "arm_open",
+        "lights_set_color",
+        "game_rps_countdown",
+        "value_random_rps_move",
+        "sensor_hand_sign",
+        "variables_set",
+        "variables_get",
+        "value_rps_winner",
+        "game_rps_show_move",
+        "display_text",
+        "display_rps",
+        "controls_if",
+        "logic_compare",
+        "text",
+        "action_twist",
+        "action_dance",
+        "move_backward",
+        "buzzer_beep",
+        "arm_home",
+        "move_stop"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Use \"set [player_move]\" and \"set [robot_move]\" right after countdown, before deciding the winner.",
+      "show_python": true
+    }
+  ]
+}

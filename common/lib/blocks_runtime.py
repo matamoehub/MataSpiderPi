@@ -153,6 +153,50 @@ def can_see_color_is(robot, color: str) -> bool:
         return False
 
 
+def count_color_or(robot, color: str, default: int = 0) -> int:
+    """sensor_count_color block helper -- how many blobs of *color* the
+    camera currently sees, or *default* on any read failure."""
+    try:
+        return int(robot.vision.count_color(color=color, show=False))
+    except Exception:
+        return default
+
+
+def move_towards_color(robot, color: str) -> None:
+    """vision_move_towards_color block helper -- wraps
+    Vision.move_towards_color() (which already needs a body reference to
+    step sideways/forward) so a block program never crashes just because
+    the colour isn't visible right now."""
+    try:
+        robot.vision.move_towards_color(color=color)
+    except Exception:
+        pass
+
+
+def hand_sign_or(robot, default: str = "") -> str:
+    """sensor_hand_sign block helper -- returns the first recognised
+    rock/paper/scissors-style game move from vision.recognize_hands(),
+    or *default* if nothing was found."""
+    try:
+        result = robot.vision.recognize_hands(show=False)
+    except Exception:
+        return default
+    moves = result.get("game_moves") or []
+    return str(moves[0]) if moves else default
+
+
+def rps_winner(player: str, robot_move: str) -> str:
+    """value_rps_winner block helper (lesson13) -- decide a rock/paper/
+    scissors round. "retry" when no hand sign was seen (player is falsy,
+    e.g. the empty string sensor_hand_sign returns by default)."""
+    if not player:
+        return "retry"
+    if player == robot_move:
+        return "draw"
+    wins = {("rock", "scissors"), ("paper", "rock"), ("scissors", "paper")}
+    return "player" if (player, robot_move) in wins else "robot"
+
+
 def _report_error(exc: Exception) -> None:
     message = _friendly_message(exc)
     block_id = _last_block_id or ""
@@ -167,4 +211,8 @@ __all__ = [
     "guard",
     "distance_cm_or",
     "can_see_color_is",
+    "hand_sign_or",
+    "count_color_or",
+    "move_towards_color",
+    "rps_winner",
 ]

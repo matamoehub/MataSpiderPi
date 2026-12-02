@@ -1,7 +1,7 @@
 {
-  "catalogue_version": 1,
+  "catalogue_version": 2,
   "min_student_robot_v2_version": "1.0.0",
-  "description": "Core block catalogue for SpiderPi: body movement, lights, sound/speech, distance sensor -- the hexapod equivalent of TurboPi's core set. Arm/vision/action-group blocks are a follow-up, not in this first catalogue.",
+  "description": "Full block catalogue for SpiderPi: body movement + tricks, arm/gripper, head camera gimbal, OLED display/eyes, lights, sound/speech, distance + colour/hand-sign vision.",
   "blocks_file": "blocks.json",
   "toolbox_file": "toolbox.json",
   "lesson_schema_file": "lesson_schema.json"

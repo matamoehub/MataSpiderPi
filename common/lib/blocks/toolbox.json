@@ -6,72 +6,190 @@
     {
       "name": "Events",
       "colour": "290",
-      "block_types": ["when_run"]
+      "block_types": [
+        "when_run"
+      ]
     },
     {
       "name": "Move",
       "colour": "160",
-      "block_types": ["move_forward", "move_backward", "move_sideways", "move_turn", "move_stop", "wait_seconds"]
+      "block_types": [
+        "move_forward",
+        "move_backward",
+        "move_sideways",
+        "move_turn",
+        "move_stop",
+        "wait_seconds"
+      ]
     },
     {
       "name": "more",
       "colour": "160",
-      "block_types": ["action_dance", "action_wave"]
+      "block_types": [
+        "action_dance",
+        "action_wave",
+        "action_attack",
+        "action_kick",
+        "action_twist"
+      ]
     },
     {
       "name": "Lights",
       "colour": "300",
-      "block_types": ["lights_set_color", "lights_off"]
+      "block_types": [
+        "lights_set_color",
+        "lights_off"
+      ]
     },
     {
       "name": "Sound",
       "colour": "20",
-      "block_types": ["say_text", "buzzer_beep"]
+      "block_types": [
+        "say_text",
+        "buzzer_beep",
+        "buzzer_off",
+        "sound_play_name"
+      ]
     },
     {
       "name": "Sensors",
       "colour": "65",
-      "block_types": ["sensor_distance_cm", "sensor_is_closer_than"]
+      "block_types": [
+        "sensor_distance_cm",
+        "sensor_is_closer_than"
+      ]
     },
     {
       "name": "more",
       "colour": "65",
-      "block_types": ["sensor_can_see_color"]
+      "block_types": [
+        "sensor_can_see_color"
+      ]
     },
     {
       "name": "Logic",
       "colour": "210",
-      "block_types": ["controls_if", "logic_compare", "logic_operation", "logic_boolean", "logic_negate"],
+      "block_types": [
+        "controls_if",
+        "logic_compare",
+        "logic_operation",
+        "logic_boolean",
+        "logic_negate"
+      ],
       "source": "blockly-core"
     },
     {
       "name": "Loops",
       "colour": "120",
-      "block_types": ["controls_repeat_ext", "controls_whileUntil"],
+      "block_types": [
+        "controls_repeat_ext",
+        "controls_whileUntil"
+      ],
       "source": "blockly-core"
     },
     {
       "name": "Text",
       "colour": "160",
-      "block_types": ["text", "text_print"],
+      "block_types": [
+        "text",
+        "text_print"
+      ],
       "source": "blockly-core"
     },
     {
       "name": "Math",
       "colour": "230",
-      "block_types": ["math_number", "math_arithmetic"],
+      "block_types": [
+        "math_number",
+        "math_arithmetic"
+      ],
       "source": "blockly-core"
     },
     {
       "name": "Functions",
       "colour": "290",
-      "block_types": ["procedures_defnoreturn", "procedures_callnoreturn"],
+      "block_types": [
+        "procedures_defnoreturn",
+        "procedures_callnoreturn"
+      ],
       "source": "blockly-core"
     },
     {
       "name": "Notes",
       "colour": "0",
-      "block_types": ["note_text"]
+      "block_types": [
+        "note_text"
+      ]
+    },
+    {
+      "name": "Arm",
+      "colour": "230",
+      "block_types": [
+        "arm_open",
+        "arm_half_open",
+        "arm_close",
+        "arm_home",
+        "arm_ready",
+        "arm_look",
+        "arm_carry",
+        "arm_place",
+        "arm_lift",
+        "arm_lower",
+        "arm_turn",
+        "arm_center_turn",
+        "arm_move_to"
+      ]
+    },
+    {
+      "name": "Head",
+      "colour": "260",
+      "block_types": [
+        "camera_center",
+        "camera_look",
+        "camera_nod",
+        "camera_shake",
+        "camera_wiggle"
+      ]
+    },
+    {
+      "name": "Display",
+      "colour": "330",
+      "block_types": [
+        "display_text",
+        "display_number",
+        "display_shape",
+        "display_eyes",
+        "display_rps",
+        "display_clear"
+      ]
+    },
+    {
+      "name": "Vision",
+      "colour": "285",
+      "block_types": [
+        "sensor_hand_sign",
+        "sensor_count_color",
+        "vision_move_towards_color"
+      ]
+    },
+    {
+      "name": "Game",
+      "colour": "330",
+      "block_types": [
+        "value_random_rps_move",
+        "game_rps_countdown",
+        "game_rps_show_move",
+        "value_rps_winner"
+      ]
+    },
+    {
+      "name": "Variables",
+      "colour": "330",
+      "block_types": [
+        "variables_get",
+        "variables_set"
+      ],
+      "source": "blockly-core"
     }
   ]
 }

@@ -25,7 +25,14 @@
         "type": "move_forward",
         "message0": "move forward for %1 seconds",
         "args0": [
-          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0,
+            "max": 30,
+            "precision": 0.1
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -41,7 +48,14 @@
         "type": "move_backward",
         "message0": "move backward for %1 seconds",
         "args0": [
-          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0,
+            "max": 30,
+            "precision": 0.1
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -57,8 +71,28 @@
         "type": "move_sideways",
         "message0": "strafe %1 for %2 seconds",
         "args0": [
-          {"type": "field_dropdown", "name": "DIRECTION", "options": [["left", "left"], ["right", "right"]]},
-          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+          {
+            "type": "field_dropdown",
+            "name": "DIRECTION",
+            "options": [
+              [
+                "left",
+                "left"
+              ],
+              [
+                "right",
+                "right"
+              ]
+            ]
+          },
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0,
+            "max": 30,
+            "precision": 0.1
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -74,8 +108,28 @@
         "type": "move_turn",
         "message0": "turn %1 for %2 seconds",
         "args0": [
-          {"type": "field_dropdown", "name": "DIRECTION", "options": [["left", "left"], ["right", "right"]]},
-          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+          {
+            "type": "field_dropdown",
+            "name": "DIRECTION",
+            "options": [
+              [
+                "left",
+                "left"
+              ],
+              [
+                "right",
+                "right"
+              ]
+            ]
+          },
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0,
+            "max": 30,
+            "precision": 0.1
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -104,7 +158,14 @@
         "type": "wait_seconds",
         "message0": "wait %1 seconds",
         "args0": [
-          {"type": "field_number", "name": "SECONDS", "value": 1, "min": 0, "max": 30, "precision": 0.1}
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0,
+            "max": 30,
+            "precision": 0.1
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -152,12 +213,30 @@
             "type": "field_dropdown",
             "name": "COLOR",
             "options": [
-              ["red", "255, 0, 0"],
-              ["green", "0, 255, 0"],
-              ["blue", "0, 0, 255"],
-              ["yellow", "255, 255, 0"],
-              ["purple", "160, 32, 240"],
-              ["off", "0, 0, 0"]
+              [
+                "red",
+                "255, 0, 0"
+              ],
+              [
+                "green",
+                "0, 255, 0"
+              ],
+              [
+                "blue",
+                "0, 0, 255"
+              ],
+              [
+                "yellow",
+                "255, 255, 0"
+              ],
+              [
+                "purple",
+                "160, 32, 240"
+              ],
+              [
+                "off",
+                "0, 0, 0"
+              ]
             ]
           }
         ],
@@ -188,7 +267,11 @@
         "type": "say_text",
         "message0": "say %1",
         "args0": [
-          {"type": "input_value", "name": "TEXT", "check": "String"}
+          {
+            "type": "input_value",
+            "name": "TEXT",
+            "check": "String"
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
@@ -231,7 +314,14 @@
         "type": "sensor_is_closer_than",
         "message0": "something closer than %1 cm ?",
         "args0": [
-          {"type": "field_number", "name": "CM", "value": 20, "min": 1, "max": 500, "precision": 1}
+          {
+            "type": "field_number",
+            "name": "CM",
+            "value": 20,
+            "min": 1,
+            "max": 500,
+            "precision": 1
+          }
         ],
         "output": "Boolean",
         "colour": 65,
@@ -251,7 +341,24 @@
           {
             "type": "field_dropdown",
             "name": "COLOR",
-            "options": [["red", "\"red\""], ["green", "\"green\""], ["blue", "\"blue\""], ["yellow", "\"yellow\""]]
+            "options": [
+              [
+                "red",
+                "\"red\""
+              ],
+              [
+                "green",
+                "\"green\""
+              ],
+              [
+                "blue",
+                "\"blue\""
+              ],
+              [
+                "yellow",
+                "\"yellow\""
+              ]
+            ]
           }
         ],
         "output": "Boolean",
@@ -265,14 +372,795 @@
       "python": "# {TEXT}",
       "json": {
         "type": "note_text",
-        "message0": "📝 note: %1",
+        "message0": "\ud83d\udcdd note: %1",
         "args0": [
-          {"type": "field_input", "name": "TEXT", "text": "explain what this does"}
+          {
+            "type": "field_input",
+            "name": "TEXT",
+            "text": "explain what this does"
+          }
         ],
         "previousStatement": null,
         "nextStatement": null,
         "colour": 0,
         "tooltip": "A note for you or your teacher -- same as a # comment in a Jupyter lesson. Doesn't affect the robot."
+      }
+    },
+    {
+      "type": "action_attack",
+      "category": "Move",
+      "python": "myRobot.body.attack()",
+      "json": {
+        "type": "action_attack",
+        "message0": "attack",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Play the built-in attack move."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "action_kick",
+      "category": "Move",
+      "python": "myRobot.body.kick()",
+      "json": {
+        "type": "action_kick",
+        "message0": "kick",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Play the built-in kick move."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "action_twist",
+      "category": "Move",
+      "python": "myRobot.body.twist()",
+      "json": {
+        "type": "action_twist",
+        "message0": "twist",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 160,
+        "tooltip": "Play the built-in twist move."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_open",
+      "category": "Arm",
+      "python": "myRobot.arm.open()",
+      "json": {
+        "type": "arm_open",
+        "message0": "open gripper",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Open the arm's gripper fully."
+      }
+    },
+    {
+      "type": "arm_half_open",
+      "category": "Arm",
+      "python": "myRobot.arm.half_open()",
+      "json": {
+        "type": "arm_half_open",
+        "message0": "half-open gripper",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Open the arm's gripper partway."
+      }
+    },
+    {
+      "type": "arm_close",
+      "category": "Arm",
+      "python": "myRobot.arm.close()",
+      "json": {
+        "type": "arm_close",
+        "message0": "close gripper",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Close the arm's gripper."
+      }
+    },
+    {
+      "type": "arm_home",
+      "category": "Arm",
+      "python": "myRobot.arm.home()",
+      "json": {
+        "type": "arm_home",
+        "message0": "move arm home",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Move the arm to its resting home position."
+      }
+    },
+    {
+      "type": "arm_ready",
+      "category": "Arm",
+      "python": "myRobot.arm.ready()",
+      "json": {
+        "type": "arm_ready",
+        "message0": "move arm to ready position",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Move the arm to its ready-to-work position."
+      }
+    },
+    {
+      "type": "arm_look",
+      "category": "Arm",
+      "python": "myRobot.arm.look()",
+      "json": {
+        "type": "arm_look",
+        "message0": "move arm to look position",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Move the arm out of the camera's view so it can see clearly."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_carry",
+      "category": "Arm",
+      "python": "myRobot.arm.carry()",
+      "json": {
+        "type": "arm_carry",
+        "message0": "move arm to carry position",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Hold whatever's in the gripper close in for carrying."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_place",
+      "category": "Arm",
+      "python": "myRobot.arm.place()",
+      "json": {
+        "type": "arm_place",
+        "message0": "move arm to place position",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Move the arm forward and down ready to set something down."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_lift",
+      "category": "Arm",
+      "python": "myRobot.arm.lift(height={HEIGHT})",
+      "json": {
+        "type": "arm_lift",
+        "message0": "lift arm %1 cm",
+        "args0": [
+          {
+            "type": "field_number",
+            "name": "HEIGHT",
+            "value": 6,
+            "min": 0,
+            "max": 20,
+            "precision": 0.5
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Raise the gripper straight up."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_lower",
+      "category": "Arm",
+      "python": "myRobot.arm.lower(height={HEIGHT})",
+      "json": {
+        "type": "arm_lower",
+        "message0": "lower arm %1 cm",
+        "args0": [
+          {
+            "type": "field_number",
+            "name": "HEIGHT",
+            "value": 3,
+            "min": 0,
+            "max": 20,
+            "precision": 0.5
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Lower the gripper straight down."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_turn",
+      "category": "Arm",
+      "python": "myRobot.arm.turn_{DIRECTION}()",
+      "json": {
+        "type": "arm_turn",
+        "message0": "turn arm %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "DIRECTION",
+            "options": [
+              [
+                "left",
+                "left"
+              ],
+              [
+                "right",
+                "right"
+              ]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Rotate the arm's base to one side."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_center_turn",
+      "category": "Arm",
+      "python": "myRobot.arm.center_turn()",
+      "json": {
+        "type": "arm_center_turn",
+        "message0": "center arm turn",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Rotate the arm's base back to the middle."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "arm_move_to",
+      "category": "Arm",
+      "python": "myRobot.arm.move({X}, {Y}, {Z}, seconds={SECONDS})",
+      "json": {
+        "type": "arm_move_to",
+        "message0": "move arm to x %1 y %2 z %3 over %4 seconds",
+        "args0": [
+          {
+            "type": "field_number",
+            "name": "X",
+            "value": 0,
+            "min": -20,
+            "max": 20,
+            "precision": 0.5
+          },
+          {
+            "type": "field_number",
+            "name": "Y",
+            "value": 10,
+            "min": -20,
+            "max": 20,
+            "precision": 0.5
+          },
+          {
+            "type": "field_number",
+            "name": "Z",
+            "value": 0,
+            "min": -20,
+            "max": 20,
+            "precision": 0.5
+          },
+          {
+            "type": "field_number",
+            "name": "SECONDS",
+            "value": 1,
+            "min": 0.1,
+            "max": 10,
+            "precision": 0.1
+          }
+        ],
+        "inputsInline": true,
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 230,
+        "tooltip": "Move the gripper to a specific x/y/z position, in centimetres from the arm's base."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "camera_center",
+      "category": "Head",
+      "python": "myRobot.camera.center_all()",
+      "json": {
+        "type": "camera_center",
+        "message0": "center camera",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 260,
+        "tooltip": "Point the camera straight ahead."
+      }
+    },
+    {
+      "type": "camera_look",
+      "category": "Head",
+      "python": "myRobot.camera.{DIRECTION}()",
+      "json": {
+        "type": "camera_look",
+        "message0": "camera look %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "DIRECTION",
+            "options": [
+              [
+                "left",
+                "glance_left"
+              ],
+              [
+                "right",
+                "glance_right"
+              ],
+              [
+                "up",
+                "look_up"
+              ],
+              [
+                "down",
+                "look_down"
+              ]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 260,
+        "tooltip": "Glance the camera to one side."
+      }
+    },
+    {
+      "type": "camera_nod",
+      "category": "Head",
+      "python": "myRobot.camera.nod()",
+      "json": {
+        "type": "camera_nod",
+        "message0": "nod camera",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 260,
+        "tooltip": "Nod the camera up and down, like saying yes."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "camera_shake",
+      "category": "Head",
+      "python": "myRobot.camera.shake()",
+      "json": {
+        "type": "camera_shake",
+        "message0": "shake camera",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 260,
+        "tooltip": "Shake the camera side to side, like saying no."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "camera_wiggle",
+      "category": "Head",
+      "python": "myRobot.camera.wiggle()",
+      "json": {
+        "type": "camera_wiggle",
+        "message0": "wiggle camera",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 260,
+        "tooltip": "Wiggle the camera playfully."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "display_text",
+      "category": "Display",
+      "python": "myRobot.display.text({TEXT})",
+      "json": {
+        "type": "display_text",
+        "message0": "show text %1",
+        "args0": [
+          {
+            "type": "input_value",
+            "name": "TEXT",
+            "check": "String"
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Show a line of text on the OLED screen."
+      }
+    },
+    {
+      "type": "display_number",
+      "category": "Display",
+      "python": "myRobot.display.number({VALUE})",
+      "json": {
+        "type": "display_number",
+        "message0": "show number %1",
+        "args0": [
+          {
+            "type": "input_value",
+            "name": "VALUE",
+            "check": "Number"
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Show a number on the OLED screen."
+      }
+    },
+    {
+      "type": "display_shape",
+      "category": "Display",
+      "python": "myRobot.display.shape({SHAPE})",
+      "json": {
+        "type": "display_shape",
+        "message0": "show shape %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "SHAPE",
+            "options": [
+              [
+                "smile",
+                "\"smile\""
+              ],
+              [
+                "eyes",
+                "\"eyes\""
+              ],
+              [
+                "triangle",
+                "\"triangle\""
+              ],
+              [
+                "square",
+                "\"square\""
+              ],
+              [
+                "diamond",
+                "\"diamond\""
+              ],
+              [
+                "spider",
+                "\"spider\""
+              ],
+              [
+                "web",
+                "\"web\""
+              ]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Show a built-in shape or face on the OLED screen."
+      }
+    },
+    {
+      "type": "display_eyes",
+      "category": "Display",
+      "python": "myRobot.display.{EXPRESSION}()",
+      "json": {
+        "type": "display_eyes",
+        "message0": "eyes %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "EXPRESSION",
+            "options": [
+              [
+                "wink",
+                "wink"
+              ],
+              [
+                "blink",
+                "blink"
+              ],
+              [
+                "sleep",
+                "sleep"
+              ],
+              [
+                "wake up",
+                "wake_up"
+              ],
+              [
+                "sleepy blink",
+                "sleepy_blink"
+              ]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Play a built-in eye expression on the OLED screen."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "display_rps",
+      "category": "Display",
+      "python": "myRobot.display.rps({SPIDER_MOVE}, {HUMAN_MOVE})",
+      "json": {
+        "type": "display_rps",
+        "message0": "show rock-paper-scissors: me %1 you %2",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "SPIDER_MOVE",
+            "options": [
+              [
+                "rock",
+                "\"rock\""
+              ],
+              [
+                "paper",
+                "\"paper\""
+              ],
+              [
+                "scissors",
+                "\"scissors\""
+              ]
+            ]
+          },
+          {
+            "type": "field_dropdown",
+            "name": "HUMAN_MOVE",
+            "options": [
+              [
+                "rock",
+                "\"rock\""
+              ],
+              [
+                "paper",
+                "\"paper\""
+              ],
+              [
+                "scissors",
+                "\"scissors\""
+              ]
+            ]
+          }
+        ],
+        "inputsInline": true,
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Show both players' rock-paper-scissors moves on the OLED screen."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "display_clear",
+      "category": "Display",
+      "python": "myRobot.display.clear_matrix()",
+      "json": {
+        "type": "display_clear",
+        "message0": "clear screen",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Clear the OLED screen."
+      }
+    },
+    {
+      "type": "buzzer_off",
+      "category": "Sound",
+      "python": "myRobot.buzzer.off()",
+      "json": {
+        "type": "buzzer_off",
+        "message0": "stop buzzer",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 20,
+        "tooltip": "Stop any buzzer sound right away."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "sound_play_name",
+      "category": "Sound",
+      "python": "myRobot.sound.play({NAME})",
+      "json": {
+        "type": "sound_play_name",
+        "message0": "play sound %1",
+        "args0": [
+          {
+            "type": "input_value",
+            "name": "NAME",
+            "check": "String"
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 20,
+        "tooltip": "Play a sound by name from the robot's sound library."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "sensor_hand_sign",
+      "category": "Vision",
+      "python": "blocks_runtime.hand_sign_or(myRobot)",
+      "json": {
+        "type": "sensor_hand_sign",
+        "message0": "hand sign seen",
+        "output": "String",
+        "colour": 285,
+        "tooltip": "The rock/paper/scissors hand sign the camera currently sees, or an empty text if none."
+      },
+      "shape": "value",
+      "is_advanced": true
+    },
+    {
+      "type": "sensor_count_color",
+      "category": "Vision",
+      "python": "blocks_runtime.count_color_or(myRobot, {COLOR})",
+      "json": {
+        "type": "sensor_count_color",
+        "message0": "how many %1 blobs ?",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "COLOR",
+            "options": [
+              [
+                "red",
+                "\"red\""
+              ],
+              [
+                "green",
+                "\"green\""
+              ],
+              [
+                "blue",
+                "\"blue\""
+              ],
+              [
+                "yellow",
+                "\"yellow\""
+              ]
+            ]
+          }
+        ],
+        "output": "Number",
+        "colour": 285,
+        "tooltip": "How many separate blobs of that colour the camera currently sees."
+      },
+      "shape": "value",
+      "is_advanced": true
+    },
+    {
+      "type": "vision_move_towards_color",
+      "category": "Vision",
+      "python": "blocks_runtime.move_towards_color(myRobot, {COLOR})",
+      "json": {
+        "type": "vision_move_towards_color",
+        "message0": "step towards %1",
+        "args0": [
+          {
+            "type": "field_dropdown",
+            "name": "COLOR",
+            "options": [
+              [
+                "red",
+                "\"red\""
+              ],
+              [
+                "green",
+                "\"green\""
+              ],
+              [
+                "blue",
+                "\"blue\""
+              ],
+              [
+                "yellow",
+                "\"yellow\""
+              ]
+            ]
+          }
+        ],
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 285,
+        "tooltip": "Side-step once to centre that colour in the camera."
+      },
+      "is_advanced": true
+    },
+    {
+      "type": "value_random_rps_move",
+      "category": "Game",
+      "python": "random.choice([\"rock\", \"paper\", \"scissors\"])",
+      "shape": "value",
+      "json": {
+        "type": "value_random_rps_move",
+        "message0": "random rock/paper/scissors move",
+        "output": "String",
+        "colour": 330,
+        "tooltip": "SpiderPi picks rock, paper, or scissors at random (lesson13)."
+      }
+    },
+    {
+      "type": "game_rps_countdown",
+      "category": "Game",
+      "python": "for _word, _freq in ((\"Ready\", 1100), (\"Rock\", 1300), (\"Paper\", 1500), (\"Scissors\", 1700), (\"Go\", 2100)):\n    myRobot.display.text(_word, seconds=0.3)\n    myRobot.sound.beep(_freq, 0.08)\nmyRobot.buzzer.off()\nmyRobot.camera.center_all()",
+      "json": {
+        "type": "game_rps_countdown",
+        "message0": "count down for rock paper scissors",
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Show \"Ready, Rock, Paper, Scissors, Go\" on the screen with a beep on each beat (lesson13)."
+      }
+    },
+    {
+      "type": "game_rps_show_move",
+      "category": "Game",
+      "python": "if {MOVE} == \"rock\":\n    myRobot.arm.close()\nelif {MOVE} == \"paper\":\n    myRobot.arm.open()\nelse:\n    myRobot.arm.half_open()",
+      "json": {
+        "type": "game_rps_show_move",
+        "message0": "show SpiderPi's move %1",
+        "args0": [
+          {
+            "type": "input_value",
+            "name": "MOVE",
+            "check": "String"
+          }
+        ],
+        "inputsInline": true,
+        "previousStatement": null,
+        "nextStatement": null,
+        "colour": 330,
+        "tooltip": "Act out rock (gripper closed), paper (gripper open), or scissors (gripper half-open) (lesson13)."
+      }
+    },
+    {
+      "type": "value_rps_winner",
+      "category": "Game",
+      "python": "blocks_runtime.rps_winner({PLAYER}, {ROBOT})",
+      "shape": "value",
+      "json": {
+        "type": "value_rps_winner",
+        "message0": "who wins: player %1 robot %2 ?",
+        "args0": [
+          {
+            "type": "input_value",
+            "name": "PLAYER",
+            "check": "String"
+          },
+          {
+            "type": "input_value",
+            "name": "ROBOT",
+            "check": "String"
+          }
+        ],
+        "inputsInline": true,
+        "output": "String",
+        "colour": 330,
+        "tooltip": "Decide the round: \"player\", \"robot\", \"draw\", or \"retry\" when no hand was seen (lesson13)."
       }
     }
   ]

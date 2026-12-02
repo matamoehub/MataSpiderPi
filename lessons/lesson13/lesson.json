@@ -12,6 +12,12 @@
       "id": "level_1",
       "title": "Level 1 - Gesture Game",
       "entry": "Lesson13.ipynb"
+    },
+    {
+      "id": "level_1_blocks",
+      "title": "Level 1 (Blocks)",
+      "entry": "Lesson13.blocks.json",
+      "kind": "blocks"
     }
   ]
 }
