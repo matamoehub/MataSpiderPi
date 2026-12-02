@@ -1,0 +1,42 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson05/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 5 (Blocks) - Camera and Colour Vision",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Camera and Colour Vision\nUse an **if** block with **camera sees ... ?** to light up a matching colour, or turn the lights off if nothing's seen.",
+      "toolbox": [
+        "when_run",
+        "sensor_can_see_color",
+        "sensor_count_color",
+        "lights_set_color",
+        "lights_off",
+        "controls_if",
+        "logic_compare",
+        "say_text"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "sensor_can_see_color goes in the if block's condition socket.",
+      "show_python": true
+    }
+  ]
+}

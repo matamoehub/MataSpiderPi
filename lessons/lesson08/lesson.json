@@ -12,6 +12,12 @@
       "id": "level_1",
       "title": "Level 1",
       "entry": "Lesson08.ipynb"
+    },
+    {
+      "id": "level_1_blocks",
+      "title": "Level 1 (Blocks)",
+      "entry": "Lesson08.blocks.json",
+      "kind": "blocks"
     }
   ]
 }

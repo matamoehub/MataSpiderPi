@@ -1,0 +1,42 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson08/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 8 (Blocks) - Obstacle Avoidance",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Obstacle Avoidance\nInside a **repeat** block, use an **if** with **something closer than ... cm ?** to decide whether to keep walking forward or back away and turn.",
+      "toolbox": [
+        "when_run",
+        "sensor_is_closer_than",
+        "move_forward",
+        "move_backward",
+        "move_turn",
+        "move_stop",
+        "controls_repeat_ext",
+        "controls_if"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Keep the repeat count reasonably small (10-20) so a test run doesn't run forever.",
+      "show_python": true
+    }
+  ]
+}

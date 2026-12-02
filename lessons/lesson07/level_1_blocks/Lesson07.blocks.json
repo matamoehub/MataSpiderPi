@@ -1,0 +1,39 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson07/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 7 (Blocks) - Face, Shape, and Expression Tools",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Face, Shape, and Expression Tools\nUse **camera sees a face ?** in an if block to choose which shape to show on the screen.",
+      "toolbox": [
+        "when_run",
+        "sensor_can_see_face",
+        "display_shape",
+        "display_clear",
+        "controls_if"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "No face: try display_clear. Face seen: try the \"smile\" shape.",
+      "show_python": true
+    }
+  ]
+}

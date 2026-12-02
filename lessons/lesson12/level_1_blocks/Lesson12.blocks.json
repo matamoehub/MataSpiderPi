@@ -1,0 +1,58 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson12/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 12 (Blocks) - Creative Mission",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Creative Mission\nThe whole catalogue is open for this one. Build your own 30-second routine using at least four different categories of block, with one decision based on a sensor.",
+      "toolbox": [
+        "when_run",
+        "move_forward",
+        "move_backward",
+        "move_sideways",
+        "move_turn",
+        "move_stop",
+        "arm_open",
+        "arm_close",
+        "arm_home",
+        "lights_set_color",
+        "lights_off",
+        "say_text",
+        "buzzer_beep",
+        "display_text",
+        "display_shape",
+        "sensor_can_see_color",
+        "sensor_is_closer_than",
+        "controls_if",
+        "action_dance",
+        "action_wave",
+        "action_attack",
+        "action_kick",
+        "action_twist",
+        "wait_seconds"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Start with when Run clicked, sketch your routine in order, then fill in the details.",
+      "show_python": true
+    }
+  ]
+}

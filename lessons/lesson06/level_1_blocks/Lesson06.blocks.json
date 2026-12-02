@@ -1,0 +1,39 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson06/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 6 (Blocks) - Tracking and Tags",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Tracking and Tags\nUse **step towards** inside a **repeat** block to track a colour across the room, one step at a time.",
+      "toolbox": [
+        "when_run",
+        "vision_move_towards_color",
+        "sensor_can_see_color",
+        "controls_repeat_ext",
+        "wait_seconds"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "AprilTag tracking isn't wired up to blocks yet -- this uses colour tracking instead, the same idea.",
+      "show_python": true
+    }
+  ]
+}

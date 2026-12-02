@@ -1,0 +1,45 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson10/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 10 (Blocks) - Sorting Challenge",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Sorting Challenge\nBuild a sequence: check a colour, pick it up, strafe to one side, place it down, then go home. Repeat for a second colour on the other side.",
+      "toolbox": [
+        "when_run",
+        "sensor_can_see_color",
+        "arm_pick_at",
+        "arm_carry",
+        "arm_place",
+        "arm_home",
+        "move_sideways",
+        "move_stop",
+        "controls_if",
+        "display_text",
+        "display_number"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Reuse the same block sequence twice, swapping the colour and the strafe direction.",
+      "show_python": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson03/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 3 (Blocks) - Action Groups",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Action Groups\nChain three or more built-in tricks together into your own routine. Add a **show text** block before each one to announce it.",
+      "toolbox": [
+        "when_run",
+        "action_dance",
+        "action_wave",
+        "action_attack",
+        "action_kick",
+        "action_twist",
+        "display_text",
+        "wait_seconds",
+        "note_text"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Each trick block is a full pre-recorded move -- there's nothing else to configure, just snap them in order.",
+      "show_python": true
+    }
+  ]
+}

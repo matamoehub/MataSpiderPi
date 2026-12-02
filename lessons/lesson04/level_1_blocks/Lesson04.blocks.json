@@ -1,0 +1,43 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson04/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 4 (Blocks) - Robotic Arm Basics",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Robotic Arm Basics\nOpen and close the gripper, then move the arm to a few different x/y/z positions. Always finish with **move arm home**.",
+      "toolbox": [
+        "when_run",
+        "arm_home",
+        "arm_ready",
+        "arm_open",
+        "arm_half_open",
+        "arm_close",
+        "arm_move_to",
+        "wait_seconds",
+        "controls_repeat_ext"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "x/y/z are in centimetres from the arm's base -- small changes are safest to start with.",
+      "show_python": true
+    }
+  ]
+}

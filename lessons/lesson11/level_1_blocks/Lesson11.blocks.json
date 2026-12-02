@@ -1,0 +1,44 @@
+{
+  "format": "spiderpi-blocks-lesson",
+  "format_version": 1,
+  "template_id": "lesson11/level_1_blocks",
+  "template_version": 1,
+  "catalogue_min_version": 2,
+  "title": "Lesson 11 (Blocks) - Kick and Carry",
+  "steps": [
+    {
+      "id": "step1",
+      "instructions": "## Kick and Carry\nStart with **kick**, then pick something up, walk it forward, place it down, and finish with **twist** to celebrate.",
+      "toolbox": [
+        "when_run",
+        "action_kick",
+        "arm_open",
+        "arm_pick_at",
+        "arm_carry",
+        "move_forward",
+        "move_stop",
+        "arm_place",
+        "arm_home",
+        "action_twist"
+      ],
+      "starter": {
+        "blocks": {
+          "languageVersion": 0,
+          "blocks": [
+            {
+              "type": "when_run",
+              "id": "start_block",
+              "x": 480,
+              "y": 40
+            }
+          ]
+        }
+      },
+      "locked": [
+        "start_block"
+      ],
+      "hint": "Order matters -- open the gripper and pick before you try to carry.",
+      "show_python": true
+    }
+  ]
+}
